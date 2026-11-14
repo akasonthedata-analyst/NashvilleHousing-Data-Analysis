@@ -1,0 +1,6 @@
+SELECT TOP (1000) [PatientID]
+      ,[PatientName]
+      ,[Age]
+      ,[City]
+      ,[InsuranceProvider]
+  FROM [SQL Tutorial ].[dbo].[Patients]
