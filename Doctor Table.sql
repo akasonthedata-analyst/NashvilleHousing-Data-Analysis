@@ -1,5 +1,0 @@
-SELECT TOP (1000) [DoctorID]
-      ,[DoctorName]
-      ,[Specialty]
-      ,[Department]
-  FROM [SQL Tutorial ].[dbo].[Doctors]

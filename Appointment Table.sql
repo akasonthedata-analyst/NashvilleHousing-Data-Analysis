@@ -1,7 +1,0 @@
-SELECT TOP (1000) [AppointmentID]
-      ,[PatientID]
-      ,[DoctorID]
-      ,[AppointmentDate]
-      ,[Status]
-      ,[Cost]
-  FROM [SQL Tutorial ].[dbo].[Appointments]
