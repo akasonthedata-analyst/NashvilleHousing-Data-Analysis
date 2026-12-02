@@ -1,3 +1,4 @@
+<img width="1828" height="779" alt="Dashboard 1 (1)" src="https://github.com/user-attachments/assets/5796f29a-5a2e-416c-85e3-20c1a256d714" />
 # 🏠 Nashville Housing Market: Data Cleaning & Real Estate Investment Analysis
 
 **Tools Used:** SQL Server (T-SQL) • Microsoft Excel • Tableau Public  
